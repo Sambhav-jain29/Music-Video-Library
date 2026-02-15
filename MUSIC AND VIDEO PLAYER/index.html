@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Music & Video Library</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <h1 class="title">🎵 Music & 🎬 Video Player</h1>
+
+<div class="container">
+
+    <!-- MUSIC PLAYER -->
+    <div class="player-section">
+        <h2>Music Player</h2>
+
+        <audio id="audioPlayer" controls></audio>
+
+        <div class="controls">
+            <button onclick="prevMusic()">⏮</button>
+            <button onclick="playMusic()">▶</button>
+            <button onclick="pauseMusic()">⏸</button>
+            <button onclick="nextMusic()">⏭</button>
+            <button onclick="skipMusic(-10)">⏪ 10s</button>
+            <button onclick="skipMusic(10)">⏩ 10s</button>
+        </div>
+
+        <input type="file" id="musicUpload" multiple accept="audio/*" />
+        <h3>Music Playlist</h3>
+        <ul id="musicList" class="playlist"></ul>
+    </div>
+
+    <!-- VIDEO PLAYER -->
+    <div class="player-section">
+        <h2>Video Player</h2>
+
+        <video id="videoPlayer" width="400" controls></video>
+
+        <div class="controls">
+            <button onclick="prevVideo()">⏮</button>
+            <button onclick="playVideo()">▶</button>
+            <button onclick="pauseVideo()">⏸</button>
+            <button onclick="nextVideo()">⏭</button>
+            <button onclick="skipVideo(-10)">⏪ 10s</button>
+            <button onclick="skipVideo(10)">⏩ 10s</button>
+        </div>
+
+        <input type="file" id="videoUpload" multiple accept="video/*" />
+        <h3>Video Playlist</h3>
+        <ul id="videoList" class="playlist"></ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
